@@ -216,7 +216,7 @@
     ],
     "review_waterproof_contradiction": false,
     "review_durability_issue": true,
-    "review_summary": "Light, breathable sneaker with slip\u2011on comfort, but seams loosen after a few months.",
+    "review_summary": "Light, breathable sneaker with slip‑on comfort, but seams loosen after a few months.",
     "id": 10,
     "title": "FlexKnit Everyday",
     "category": "sneakers",
@@ -546,5 +546,134 @@
     "category": "jackets",
     "price": 110.0,
     "rating": 3.7
+  },
+  {
+    "id": 26,
+    "title": "SummitGrip Hiking Pro",
+    "category": "hiking shoes",
+    "price": 85.0,
+    "rating": 4.7,
+    "water": "waterproof",
+    "lightweight": true,
+    "weight_oz": 11.0,
+    "materials": [
+      "waterproof membrane",
+      "rubber outsole"
+    ],
+    "intended_use": [
+      "hiking",
+      "trekking",
+      "mountain trails"
+    ],
+    "features": [
+      "breathable",
+      "durable"
+    ],
+    "review_waterproof_contradiction": false,
+    "review_durability_issue": false,
+    "review_summary": "Comfortable hiking shoe with reliable waterproof protection and strong grip."
+  },
+  {
+    "id": 27,
+    "title": "TrailWalker Lite",
+    "category": "hiking shoes",
+    "price": 65.0,
+    "rating": 4.4,
+    "water": "water_resistant",
+    "lightweight": true,
+    "weight_oz": 9.5,
+    "materials": [
+      "mesh",
+      "synthetic upper"
+    ],
+    "intended_use": [
+      "hiking",
+      "day hikes",
+      "walking trails"
+    ],
+    "features": [
+      "breathable"
+    ],
+    "review_waterproof_contradiction": false,
+    "review_durability_issue": false,
+    "review_summary": "Lightweight and comfortable for day hikes, but not designed for heavy rain."
+  },
+  {
+    "id": 28,
+    "title": "RockPath Trekker",
+    "category": "hiking shoes",
+    "price": 110.0,
+    "rating": 4.6,
+    "water": "waterproof",
+    "lightweight": false,
+    "weight_oz": 15.0,
+    "materials": [
+      "leather",
+      "reinforced rubber"
+    ],
+    "intended_use": [
+      "hiking",
+      "rocky trails",
+      "trekking"
+    ],
+    "features": [
+      "durable"
+    ],
+    "review_waterproof_contradiction": false,
+    "review_durability_issue": false,
+    "review_summary": "Durable hiking footwear with strong grip and reliable waterproof protection."
+  },
+  {
+    "id": 29,
+    "title": "CampNest 2P",
+    "category": "camping tents",
+    "price": 95.0,
+    "rating": 4.6,
+    "water": "waterproof",
+    "lightweight": true,
+    "weight_oz": 72.0,
+    "materials": [
+      "polyester",
+      "fiberglass poles"
+    ],
+    "intended_use": [
+      "camping",
+      "backpacking",
+      "two-person camping"
+    ],
+    "features": [
+      "two_person",
+      "packable",
+      "waterproof"
+    ],
+    "review_waterproof_contradiction": false,
+    "review_durability_issue": false,
+    "review_summary": "Compact two-person tent with reliable rain protection and easy setup."
+  },
+  {
+    "id": 30,
+    "title": "FamilyBase 4P",
+    "category": "camping tents",
+    "price": 145.0,
+    "rating": 4.5,
+    "water": "water_resistant",
+    "lightweight": false,
+    "weight_oz": 160.0,
+    "materials": [
+      "polyester",
+      "steel poles"
+    ],
+    "intended_use": [
+      "camping",
+      "family camping",
+      "four-person camping"
+    ],
+    "features": [
+      "four_person",
+      "spacious"
+    ],
+    "review_waterproof_contradiction": false,
+    "review_durability_issue": false,
+    "review_summary": "Spacious family tent with room for four people; suitable for ordinary camping conditions."
   }
 ]

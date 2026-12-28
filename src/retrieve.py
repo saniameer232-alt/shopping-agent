@@ -1,14 +1,30 @@
+
 import json
 from .schema import Product, Query
 
 
 def load_catalog(path: str = "data/catalog.json") -> list[Product]:
     with open(path, encoding="utf-8") as f:
-        return [Product(**p) for p in json.load(f)]
+        data = json.load(f)
+
+    return [Product(**product) for product in data]
 
 
 def retrieve(catalog: list[Product], q: Query) -> list[Product]:
-    """Candidates chunna: agar category pata hai to sirf usi category ke products."""
+    candidates = list(catalog)
+
+    # Category filtering
     if q.category:
-        return [p for p in catalog if p.category == q.category]
-    return list(catalog)
+        candidates = [
+            p for p in candidates
+            if p.category == q.category
+        ]
+
+    # Strict budget filtering
+    if q.max_price is not None:
+        candidates = [
+            p for p in candidates
+            if p.price <= q.max_price
+        ]
+
+    return candidates
